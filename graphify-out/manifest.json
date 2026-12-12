@@ -132,9 +132,9 @@
     "semantic_hash": ""
   },
   "app/core/config.py": {
-    "mtime": 1793738513.794697,
-    "seen": 1793738993.066773,
-    "ast_hash": "e5b8bfa178543e5a6699bddac0ecd1ab",
+    "mtime": 1797060556.5216815,
+    "seen": 1797060585.681122,
+    "ast_hash": "0e3cbbfb83b5fe10324911e6526cd5ab",
     "semantic_hash": ""
   },
   "app/core/errors.py": {
@@ -210,9 +210,9 @@
     "semantic_hash": "bfd161f77043d3248d6f299f27d89c9f"
   },
   "app/main.py": {
-    "mtime": 1793738479.8283684,
-    "seen": 1793738993.066793,
-    "ast_hash": "c66b75133de9425a6971e8018255908b",
+    "mtime": 1797060556.4676795,
+    "seen": 1797060585.681144,
+    "ast_hash": "945839037f822155d2848909a541b49d",
     "semantic_hash": ""
   },
   "app/models/__init__.py": {
@@ -630,9 +630,9 @@
     "semantic_hash": ""
   },
   "scripts/new_api.py": {
-    "mtime": 1793738832.4274251,
-    "seen": 1793738993.0668201,
-    "ast_hash": "3c9ee543d0a15a497f273565086b196b",
+    "mtime": 1793739012.9196959,
+    "seen": 1797060585.68117,
+    "ast_hash": "66d5c92b3c8e5ba028e225dcf5e1a2d0",
     "semantic_hash": ""
   },
   "examples/cursos.yaml": {
@@ -678,9 +678,9 @@
     "semantic_hash": ""
   },
   "tests/test_new_api.py": {
-    "mtime": 1790460467.8386273,
-    "seen": 1790462893.3090088,
-    "ast_hash": "6eda7a52d087ad97ab4da1af7699582b",
+    "mtime": 1793739406.3278313,
+    "seen": 1797060585.6811981,
+    "ast_hash": "004540d72e33f877aa7e4e9dc58dd45c",
     "semantic_hash": ""
   },
   "security/reports/ronda7-seguridad.md": {
@@ -1221,6 +1221,24 @@
     "mtime": 1793738067.5350268,
     "seen": 1793738993.066896,
     "ast_hash": "3836d382ce77502e6e4a0e94ee10ee72",
+    "semantic_hash": ""
+  },
+  "app/core/keep_alive.py": {
+    "mtime": 1797060556.435547,
+    "seen": 1797060585.6811252,
+    "ast_hash": "1744f771caadc7b8e9377deb41ce8a6b",
+    "semantic_hash": ""
+  },
+  "tests/test_keep_alive.py": {
+    "mtime": 1797060556.4383357,
+    "seen": 1797060585.6811972,
+    "ast_hash": "6a1c0e36ed8bfaad3b7d24b90d749837",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793739864.7358088,
+    "seen": 1797060585.681209,
+    "ast_hash": "215dcbfbec7e716fd957d7dce16d0a25",
     "semantic_hash": ""
   }
 }
